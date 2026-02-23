@@ -1,7 +1,12 @@
-﻿namespace concert_booking
-{
-    public class Class1
-    {
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
+namespace ConcertBooking.Entities
+{
+    internal class Class1
+    {
     }
 }
